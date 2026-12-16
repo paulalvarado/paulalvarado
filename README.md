@@ -1,6 +1,6 @@
 ## Hola, soy Paúl Pérez
 
-Desarrollador Full Stack en San Salvador, El Salvador. Tengo 9 años de experiencia, 7 de ellos en Web Informática, construyendo sistemas empresariales con **PHP (CodeIgniter 4)** y **React con TypeScript**.
+Desarrollador Full Stack en San Salvador, El Salvador. Tengo 7 años de experiencia, todos en Web Informática, construyendo sistemas empresariales con **PHP (CodeIgniter 4)** y **React con TypeScript**.
 
 Me dedico sobre todo a integraciones de negocio: Odoo ERP, facturación electrónica (DTE) ante el Ministerio de Hacienda y cobros con Wompi y Serfinsa. Trabajo con pruebas automatizadas y despliegue continuo con Docker, Dokploy y GitHub Actions.
 
